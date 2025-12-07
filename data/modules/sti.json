@@ -1,0 +1,521 @@
+{
+  "id": "sti",
+  "title": "STI Panel Testing",
+  "description": "Comprehensive guide to sexually transmitted infection panel testing including sensitive sample handling, assay protocols, and confidential result reporting.",
+  "duration": "60 minutes",
+  "sections": [
+    {
+      "id": "sti-overview",
+      "title": "STI Panel Overview",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Sexual Transmitted Infections: Public Health Impact"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sexually transmitted infections (STIs) affect millions of individuals worldwide. Early detection and treatment prevent complications such as pelvic inflammatory disease, infertility, and transmission to partners. The Studio 7 Flex STI Panel provides rapid, accurate detection of the most common bacterial STIs from a single sample."
+        },
+        {
+          "type": "heading",
+          "text": "Pathogens Detected"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Chlamydia trachomatis** (CT) - most common bacterial STI",
+            "**Neisseria gonorrhoeae** (NG) - second most common",
+            "**Trichomonas vaginalis** (TV) - most common non-viral STI",
+            "**Mycoplasma genitalium** (MG) - emerging pathogen",
+            "**Ureaplasma urealyticum** - associated with urethritis"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "text": "The panel includes a human DNA/RNA control to verify sample adequacy and detect potential inhibition."
+        },
+        {
+          "type": "heading",
+          "text": "Clinical Applications"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Symptomatic Testing**: Urethritis, cervicitis, pelvic inflammatory disease",
+            "**Screening Programs**: Annual screening for sexually active individuals <25 years",
+            "**Pregnancy Testing**: Prevent vertical transmission and pregnancy complications",
+            "**Sexual Assault Evaluation**: Part of forensic examination protocol",
+            "**Partner Notification**: Rapid diagnosis facilitates contact tracing"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Advantages of Molecular Testing"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Higher sensitivity than culture (especially for Chlamydia)",
+            "Can test non-invasive specimens (urine, self-collected swabs)",
+            "Detects organisms difficult to culture (M. genitalium, T. vaginalis)",
+            "Results in 90 minutes vs. days for culture",
+            "Single test detects multiple pathogens"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "warning",
+          "text": "STI results are highly sensitive and confidential. Strict privacy protocols must be followed at all times."
+        }
+      ]
+    },
+    {
+      "id": "sample-collection-sti",
+      "title": "Sample Collection and Handling",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Acceptable Sample Types"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sample type depends on patient sex and anatomical site:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Male Urine**: First-catch (first 10-30 mL of void) - preferred for males",
+            "**Female Urine**: First-catch - acceptable, but vaginal swab preferred",
+            "**Vaginal Swab**: Self-collected or clinician-collected - most sensitive for females",
+            "**Endocervical Swab**: Clinician-collected - acceptable",
+            "**Urethral Swab**: Male urethral swab - acceptable but less preferred than urine",
+            "**Rectal Swab**: For extragenital testing - acceptable",
+            "**Pharyngeal Swab**: For extragenital testing - acceptable"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "First-Catch Urine Collection"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Patient should not have voided for at least 1 hour (2 hours preferred).",
+            "Provide sterile collection cup.",
+            "Collect first 10-30 mL of urine stream without cleansing (first-catch).",
+            "Do NOT collect midstream (will dilute urethral organisms).",
+            "Cap tightly and label with patient ID.",
+            "No preservative required for molecular testing."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "text": "First morning void provides highest organism concentration but is not required with sensitive PCR methods."
+        },
+        {
+          "type": "heading",
+          "text": "Vaginal Swab Collection (Self-Collected)"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Provide patient with collection kit containing swab and transport tube.",
+            "Patient in private room with instructions.",
+            "Remove swab from package without touching tip.",
+            "Insert swab 2 inches into vagina.",
+            "Rotate swab for 10-30 seconds against vaginal walls.",
+            "Withdraw swab without touching external skin.",
+            "Place swab in transport tube.",
+            "Break swab shaft at scoreline and cap tube."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Endocervical Swab Collection (Clinician-Collected)"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Insert speculum (do not use lubricant - may inhibit PCR).",
+            "Remove excess mucus from cervix with large swab (discard).",
+            "Insert collection swab into endocervical canal.",
+            "Rotate swab for 10-30 seconds.",
+            "Avoid touching vaginal walls when withdrawing.",
+            "Place swab in transport medium."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Extragenital Site Collection"
+        },
+        {
+          "type": "paragraph",
+          "text": "Rectal and pharyngeal testing increasingly important:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Rectal**: Insert swab 1-2 inches into anal canal, rotate 10 seconds",
+            "**Pharyngeal**: Swab posterior pharynx and tonsillar areas",
+            "Use separate swabs for each site - do not pool",
+            "Extragenital infections often asymptomatic but transmissible"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "text": "CDC recommends annual extragenital screening for men who have sex with men (MSM) based on sexual practices."
+        },
+        {
+          "type": "heading",
+          "text": "Sample Storage and Stability"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Room Temperature**: Swabs in transport medium stable 7 days",
+            "**Refrigerated (2-8°C)**: Stable 30 days",
+            "**Frozen (-20°C)**: Stable 6 months",
+            "**Urine**: Refrigerate if not tested within 24 hours",
+            "Allow frozen samples to thaw at room temperature"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Confidentiality and Sample Handling"
+        },
+        {
+          "type": "paragraph",
+          "text": "STI testing requires special privacy considerations:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Use anonymous or coded identifiers when possible",
+            "Store specimens in secure, limited-access area",
+            "Ensure computer screen privacy when handling results",
+            "Do not discuss patient STI status in public areas",
+            "Follow all HIPAA regulations for confidential information",
+            "Be aware of state reporting requirements"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sti-testing-procedure",
+      "title": "STI Panel Testing Procedure",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Sample Preparation for Swabs"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Vortex swab in transport medium for 30 seconds.",
+            "Express liquid from swab by pressing against tube wall while removing.",
+            "Discard swab.",
+            "Transfer 200 µL of specimen to extraction plate well.",
+            "Add internal control (20 µL) to each sample.",
+            "Proceed with automated nucleic acid extraction."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Sample Preparation for Urine"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Mix urine by inversion 10 times.",
+            "Transfer 2 mL urine to centrifuge tube.",
+            "Centrifuge at 16,000 x g for 10 minutes.",
+            "Remove and discard supernatant (leave ~100 µL).",
+            "Resuspend pellet by vortexing.",
+            "Transfer 200 µL resuspended pellet to extraction plate.",
+            "Add internal control and proceed with extraction."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Nucleic Acid Extraction"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Load prepared samples into extraction system.",
+            "Select 'STI Panel Extraction' protocol.",
+            "Extraction time: approximately 30 minutes.",
+            "Extracted nucleic acids eluted in 50 µL buffer.",
+            "Use immediately or store at -20°C for up to 7 days."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "PCR Setup and Amplification"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Thaw STI Panel Master Mix at room temperature.",
+            "Dispense 15 µL master mix per well.",
+            "Add 5 µL extracted sample (total 20 µL).",
+            "Include positive control (all targets).",
+            "Include negative control (nuclease-free water).",
+            "Seal with optical adhesive seal.",
+            "Load into Studio 7 Flex and select 'STI Panel' protocol.",
+            "Run time: 90 minutes."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "warning",
+          "text": "Use separate work areas for STI and other testing when possible to prevent cross-contamination and maintain privacy."
+        }
+      ]
+    },
+    {
+      "id": "sti-results",
+      "title": "Result Interpretation and Reporting",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Positive Result Criteria"
+        },
+        {
+          "type": "paragraph",
+          "text": "Report pathogen as DETECTED when:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Target Ct ≤ 36.0",
+            "Exponential amplification curve",
+            "Internal control amplifies (Ct ≤ 35)",
+            "Positive control valid",
+            "Negative controls negative"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Negative Result Criteria"
+        },
+        {
+          "type": "list",
+          "items": [
+            "No amplification of pathogen targets (Ct > 36 or undetermined)",
+            "Internal control amplifies appropriately",
+            "All quality controls valid"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Clinical Interpretation by Pathogen"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Chlamydia trachomatis (CT):**"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Most common bacterial STI",
+            "Often asymptomatic (especially females)",
+            "Can cause PID, infertility if untreated",
+            "Treatment: Azithromycin 1g single dose or Doxycycline 100mg BID x 7 days",
+            "Test of cure not routinely recommended"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Neisseria gonorrhoeae (NG):**"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Second most common bacterial STI",
+            "Increasing antibiotic resistance",
+            "Treatment: Ceftriaxone 500mg IM single dose",
+            "Often co-infected with CT (treat both)",
+            "Test of cure recommended 1-2 weeks after treatment"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "warning",
+          "text": "All positive NG results should be confirmed with culture for antimicrobial susceptibility testing due to rising resistance."
+        },
+        {
+          "type": "paragraph",
+          "text": "**Trichomonas vaginalis (TV):**"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Most common non-viral STI worldwide",
+            "More symptomatic in females (discharge, odor)",
+            "Associated with preterm delivery in pregnancy",
+            "Treatment: Metronidazole 2g single dose or 500mg BID x 7 days",
+            "Treat sexual partners even if asymptomatic"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Mycoplasma genitalium (MG):**"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Emerging pathogen, prevalence 1-3%",
+            "Causes urethritis, cervicitis, PID",
+            "High rates of macrolide resistance",
+            "Treatment: Doxycycline x 7 days followed by Moxifloxacin x 7 days",
+            "Test of cure recommended"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Co-Infections"
+        },
+        {
+          "type": "paragraph",
+          "text": "Multiple STI co-infections common:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Report all pathogens detected",
+            "CT/NG co-infection occurs in 10-40% of cases",
+            "Treat all detected pathogens",
+            "Consider HIV/Syphilis testing for any STI diagnosis",
+            "Partner notification essential for all detected STIs"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Invalid Results"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Internal control failure**: Insufficient sample, inhibition, or processing error",
+            "**Action**: Request new specimen, particularly for negative results",
+            "**If target positive with IC failure**: Likely valid positive (organism DNA abundant)"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Reporting Requirements"
+        },
+        {
+          "type": "paragraph",
+          "text": "STI test results have special reporting considerations:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Confidentiality**: Report only to ordering provider or designated contact",
+            "**Public Health Reporting**: CT, NG reportable to health department in most states",
+            "**Partner Notification**: Facilitate partner services through health department",
+            "**Expedited Partner Therapy**: Provide prescriptions for partners where legally allowed",
+            "**Minors**: Know state laws regarding minor consent and parent notification",
+            "**Positive Result Follow-up**: Ensure treatment and partner notification occurred"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "danger",
+          "text": "Failure to maintain STI result confidentiality is a HIPAA violation and can result in legal consequences."
+        }
+      ]
+    },
+    {
+      "id": "special-considerations",
+      "title": "Special Populations and Considerations",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Pregnancy Screening"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Screen all pregnant patients at first prenatal visit",
+            "Rescreen high-risk patients in third trimester",
+            "Untreated CT/NG can cause preterm birth, neonatal conjunctivitis/pneumonia",
+            "TV associated with preterm delivery and low birth weight",
+            "Safe antibiotics: Azithromycin, Ceftriaxone, Metronidazole (after first trimester)"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Adolescent Testing"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Most states allow minor consent for STI testing without parental notification",
+            "Annual screening recommended for sexually active individuals <25 years",
+            "Non-invasive specimen collection (urine, self-swab) increases acceptance",
+            "Provide counseling on safer sex practices",
+            "Ensure confidential result delivery"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Sexual Assault Examinations"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Test at time of exam (baseline)",
+            "Retest at 2 weeks (window period for seroconversion of HIV/Syphilis)",
+            "Test all sites of contact (genital, rectal, pharyngeal)",
+            "Provide prophylactic treatment per local protocol",
+            "Ensure forensic chain of custody if samples may be legal evidence"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Men Who Have Sex with Men (MSM)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Higher prevalence of STIs in this population",
+            "Test urogenital, rectal, and pharyngeal sites annually (or every 3-6 months if high risk)",
+            "Asymptomatic infections common at all sites",
+            "Coordinate testing with HIV/Syphilis screening",
+            "Consider PrEP (pre-exposure prophylaxis) counseling"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Test of Cure"
+        },
+        {
+          "type": "paragraph",
+          "text": "Repeat testing after treatment:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**CT**: Not routinely recommended (high treatment cure rate)",
+            "**NG**: Recommended at 7-14 days (resistance concerns)",
+            "**TV**: Recommended at 2 weeks for women",
+            "**MG**: Recommended at 3-5 weeks (high treatment failure rate)",
+            "**Wait 3-4 weeks**: Avoid false positives from dead organism DNA"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "text": "Reinfection is common (20-30% within 3 months). Recommend retesting at 3 months regardless of symptoms."
+        }
+      ]
+    }
+  ]
+}
+

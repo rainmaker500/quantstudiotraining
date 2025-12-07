@@ -1,0 +1,444 @@
+{
+  "id": "maintenance",
+  "title": "Maintenance & Calibration",
+  "description": "Essential maintenance procedures, preventive maintenance schedules, calibration protocols, and consumable replacement for optimal Studio 7 Flex performance.",
+  "duration": "50 minutes",
+  "sections": [
+    {
+      "id": "daily-maintenance",
+      "title": "Daily Maintenance Procedures",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Daily Maintenance Checklist"
+        },
+        {
+          "type": "paragraph",
+          "text": "Perform these procedures at the start of each workday or before running samples:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Verify power indicator light is green (system ready).",
+            "Check touchscreen for any error messages or alerts.",
+            "Inspect instrument exterior for cleanliness - wipe with 70% IPA if needed.",
+            "Open sample drawer and inspect for debris or spills.",
+            "Clean sample drawer with lint-free wipe and 70% ethanol.",
+            "Inspect optical window in drawer for smudges or residue.",
+            "Clean optical window with optical-grade lens paper if needed.",
+            "Verify ventilation fan operation (listen for airflow at rear).",
+            "Check that all cables are securely connected.",
+            "Review previous day's maintenance log for any outstanding issues."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "text": "Create a daily maintenance logbook. Document completion with date, time, operator initials, and any issues noted."
+        },
+        {
+          "type": "heading",
+          "text": "Sample Drawer Cleaning"
+        },
+        {
+          "type": "paragraph",
+          "text": "Proper drawer cleaning prevents cross-contamination and ensures optical quality:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Open drawer and remove any remaining plates from previous runs.",
+            "Spray lint-free wipe with 70% ethanol (do not spray directly into drawer).",
+            "Wipe all surfaces of drawer including walls and floor.",
+            "Pay special attention to corners where spills may accumulate.",
+            "Inspect optical window at bottom of drawer.",
+            "If window has residue: use optical-grade lens paper with ethanol.",
+            "Wipe in circular motion from center outward.",
+            "Allow to air dry completely before loading samples.",
+            "Never use abrasive materials on optical surfaces."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "System Status Verification"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "On touchscreen, navigate to 'Status' > 'System Health'.",
+            "Verify all subsystems show green status: Thermal, Optical, Mechanical.",
+            "Check error log for any overnight errors or warnings.",
+            "Review system temperature - should be at ambient temp when idle.",
+            "Verify available disk space > 20% (delete old run files if needed).",
+            "Check reagent and consumable inventory in tracking system."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "warning",
+          "text": "Do not run samples if any system status shows amber or red. Contact service or supervisor."
+        }
+      ]
+    },
+    {
+      "id": "weekly-maintenance",
+      "title": "Weekly Maintenance Procedures",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Weekly Maintenance Checklist"
+        },
+        {
+          "type": "paragraph",
+          "text": "Perform these procedures once per week, preferably on the same day:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Perform all daily maintenance procedures.",
+            "Deep clean instrument exterior with approved cleaner.",
+            "Inspect and clean all exterior ports and connections.",
+            "Clean touchscreen with microfiber cloth.",
+            "Inspect power cable for wear or damage.",
+            "Check network connection status and connectivity.",
+            "Verify date/time accuracy on system.",
+            "Review and export audit trail logs.",
+            "Check and record instrument cycle count.",
+            "Update maintenance logbook."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Deep Cleaning Procedure"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Power off instrument (3-second press on power button).",
+            "Unplug power cable from rear panel.",
+            "Clean exterior housing with mild detergent and water on cloth.",
+            "Wipe dry with lint-free cloth.",
+            "Clean ventilation grilles at rear with soft brush or compressed air.",
+            "Inspect and clean USB ports with compressed air.",
+            "Clean around drawer opening with cotton swabs and ethanol.",
+            "Reconnect power and power on.",
+            "Verify system boots normally and runs self-diagnostics."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "warning",
+          "text": "Never spray liquids directly onto instrument. Always apply cleaners to cloth first."
+        },
+        {
+          "type": "heading",
+          "text": "Software Maintenance"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Check for software updates on ThermoFisher support portal.",
+            "Export run data to backup location (external drive or network).",
+            "Delete old run files beyond retention period (check lab policy).",
+            "Verify automatic backup is functioning if configured.",
+            "Review audit trail for any unusual user activity.",
+            "Update user passwords approaching expiration."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Quality Control Review"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Review all QC results from past week.",
+            "Plot positive control Ct values on Levey-Jennings chart.",
+            "Verify all results within acceptable range.",
+            "Investigate any trends or shifts in QC performance.",
+            "Document review with signature and date."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "monthly-maintenance",
+      "title": "Monthly Preventive Maintenance",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Monthly Maintenance Checklist"
+        },
+        {
+          "type": "paragraph",
+          "text": "Perform these comprehensive maintenance procedures monthly:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Perform all daily and weekly maintenance procedures.",
+            "Run instrument performance verification test.",
+            "Verify temperature accuracy across all setpoints.",
+            "Clean optical system (requires service kit).",
+            "Inspect and clean Peltier block.",
+            "Check cooling fan operation and clean if needed.",
+            "Verify seal quality with test plate.",
+            "Update preventive maintenance log.",
+            "Schedule any needed service or repairs.",
+            "Review and update standard operating procedures if needed."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Performance Verification Test"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Obtain performance verification kit (order from ThermoFisher).",
+            "Prepare test samples according to kit instructions.",
+            "Run samples using standard protocol.",
+            "Analyze results against acceptance criteria in kit documentation.",
+            "All parameters must meet specifications.",
+            "Document results in QA file.",
+            "If any parameter fails, contact ThermoFisher service."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Temperature Accuracy Verification"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "From service menu, select 'Temperature Verification'.",
+            "Load calibrated verification plate (provided with system).",
+            "System will test: 4°C, 50°C, 60°C, 72°C, 95°C.",
+            "Test duration: approximately 45 minutes.",
+            "Review results: All temperatures must be within ±0.5°C of target.",
+            "Print and file verification report.",
+            "If out of specification, contact ThermoFisher service for calibration."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "text": "Temperature verification is critical for PCR accuracy. Document all verification results for regulatory compliance."
+        },
+        {
+          "type": "heading",
+          "text": "Optical System Cleaning"
+        },
+        {
+          "type": "paragraph",
+          "text": "Clean optical components monthly or if fluorescence signals decline:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Obtain optical cleaning kit (part #SF-CLEAN-OPT).",
+            "Power off instrument and open drawer fully.",
+            "Use provided optical-grade swabs with cleaning solution.",
+            "Gently clean optical window in drawer base.",
+            "Clean LED excitation ports (visible as small lenses).",
+            "Clean detection optics (CCD window).",
+            "Allow to air dry 5 minutes.",
+            "Close drawer and power on.",
+            "Run positive control to verify optical performance."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "danger",
+          "text": "Use only approved optical cleaning materials. Improper cleaning can permanently damage optical components."
+        }
+      ]
+    },
+    {
+      "id": "calibration-schedules",
+      "title": "Calibration and Qualification Schedules",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Calibration Requirements"
+        },
+        {
+          "type": "paragraph",
+          "text": "Studio 7 Flex requires periodic calibration to maintain performance specifications:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Temperature Calibration**: Annually or after instrument movement",
+            "**Optical Calibration**: Every 6 months or 500 runs, whichever first",
+            "**Performance Qualification**: Annually or after major service",
+            "**Installation Qualification**: After initial installation or relocation"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Optical Calibration Procedure"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Order optical calibration kit (part #SF-CAL-001).",
+            "Kit contains plate with standardized fluorophores in specific wells.",
+            "Load calibration plate according to kit map.",
+            "Navigate to 'Service' > 'Optical Calibration'.",
+            "Follow on-screen prompts.",
+            "Calibration measures baseline fluorescence in all channels and wells.",
+            "System calculates and applies correction factors.",
+            "Calibration takes approximately 20 minutes.",
+            "Print calibration certificate and file in QA records.",
+            "Next calibration due date automatically updated in system."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "warning",
+          "text": "Do not run patient samples with expired optical calibration. Results may not be accurate."
+        },
+        {
+          "type": "heading",
+          "text": "Annual Performance Qualification"
+        },
+        {
+          "type": "paragraph",
+          "text": "Comprehensive annual PQ verifies all system functions:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Temperature Accuracy**: Verify all setpoints within specification",
+            "**Temperature Uniformity**: Measure all 96 well positions",
+            "**Optical Performance**: Sensitivity, linearity, crosstalk",
+            "**Software Functions**: Data integrity, calculations, user access",
+            "**Network Connectivity**: LIS interface, data export",
+            "**Documentation**: SOPs current, training records up-to-date"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "When to Request Service Calibration"
+        },
+        {
+          "type": "paragraph",
+          "text": "Contact ThermoFisher service for calibration when:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Temperature verification fails (>±0.5°C from target)",
+            "Consistent failure of positive controls across multiple lots",
+            "High Ct values across all samples (compared to historical data)",
+            "Asymmetric amplification patterns across plate",
+            "Error codes related to temperature or optical systems",
+            "After any service repair involving thermal or optical components",
+            "After instrument is moved to new location"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "consumables",
+      "title": "Consumables and Parts Replacement",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Regular Consumables Inventory"
+        },
+        {
+          "type": "paragraph",
+          "text": "Maintain adequate stock of these consumables:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**PCR Plates**: 96-well, semi-skirted or fully-skirted",
+            "**Optical Adhesive Seals**: Compatible with plate type",
+            "**Master Mix Kits**: All assay types used in lab",
+            "**Positive/Negative Controls**: For each assay",
+            "**Extraction Kits**: Appropriate for specimen types",
+            "**Tips**: Various sizes for pipettes",
+            "**Gloves**: Powder-free nitrile",
+            "**Cleaning Supplies**: 70% ethanol, lint-free wipes, lens paper"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Part Numbers and Ordering"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Optical Calibration Kit**: SF-CAL-001 (required every 6 months)",
+            "**Performance Verification Kit**: SF-PV-001 (required annually)",
+            "**Optical Cleaning Kit**: SF-CLEAN-OPT (as needed)",
+            "**Replacement Filters**: SF-FILT-001 (annually)",
+            "Order consumables from ThermoFisher directly or authorized distributor"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Storage Requirements"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Master Mix**: Store at -20°C, do not exceed expiration date",
+            "**Controls**: Follow package insert for each assay",
+            "**Plates**: Store at room temperature, protect from dust",
+            "**Seals**: Store at room temperature, protect from humidity",
+            "**Extraction Kits**: Room temperature unless specified otherwise"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "text": "Implement inventory management system with par levels and automatic reordering to prevent stockouts."
+        },
+        {
+          "type": "heading",
+          "text": "Expiration Date Management"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Log all reagent lot numbers and expiration dates upon receipt.",
+            "Rotate stock using FIFO (first in, first out) system.",
+            "Check expiration dates before each use.",
+            "Never use expired reagents - impacts accuracy and invalidates results.",
+            "Mark reagents approaching expiration (30 days out).",
+            "Set up email alerts for critical reagent expiration if possible.",
+            "Document disposal of expired reagents per lab protocol."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "When to Replace Instrument Components"
+        },
+        {
+          "type": "paragraph",
+          "text": "Certain components have limited lifespan:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**LED Light Sources**: ~50,000 hours (approximately 5-7 years)",
+            "**Cooling Fans**: ~30,000 hours (approximately 3-5 years)",
+            "**Peltier Module**: ~10,000 cycles (varies by usage)",
+            "**Optical Filters**: Annually or if damaged",
+            "ThermoFisher service will monitor component life during annual PM"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "text": "Keep service contact information readily available: ThermoFisher Service 1-800-955-6288 or service@thermofisher.com"
+        }
+      ]
+    }
+  ]
+}
+

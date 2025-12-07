@@ -1,0 +1,474 @@
+{
+  "id": "uti",
+  "title": "UTI Panel Testing",
+  "description": "Complete guide to urinary tract infection panel testing including sample handling, assay protocols, result interpretation, and clinical correlation.",
+  "duration": "60 minutes",
+  "sections": [
+    {
+      "id": "uti-overview",
+      "title": "UTI Panel Overview",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Urinary Tract Infections: Clinical Significance"
+        },
+        {
+          "type": "paragraph",
+          "text": "Urinary tract infections (UTIs) are among the most common bacterial infections, affecting millions annually. Traditional urine culture takes 24-72 hours for results. The Studio 7 Flex UTI Panel provides rapid molecular detection of common uropathogens in just 90 minutes, enabling faster treatment decisions."
+        },
+        {
+          "type": "heading",
+          "text": "Pathogens Detected"
+        },
+        {
+          "type": "paragraph",
+          "text": "The UTI panel detects bacterial pathogens responsible for >95% of UTIs:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Escherichia coli** (most common, 70-85% of UTIs)",
+            "**Klebsiella pneumoniae**",
+            "**Klebsiella oxytoca**",
+            "**Proteus mirabilis**",
+            "**Enterococcus faecalis**",
+            "**Enterococcus faecium**",
+            "**Pseudomonas aeruginosa**",
+            "**Staphylococcus saprophyticus**",
+            "**Staphylococcus aureus**",
+            "**Group B Streptococcus** (Streptococcus agalactiae)"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "text": "The panel includes a human DNA control to verify sample adequacy and detect potential inhibition."
+        },
+        {
+          "type": "heading",
+          "text": "Clinical Applications"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Emergency Department**: Rapid diagnosis for symptomatic patients",
+            "**Pregnant Women**: Quick detection for prenatal care",
+            "**Recurrent UTI**: Fast identification for targeted therapy",
+            "**Complicated UTI**: Early pathogen identification in high-risk patients",
+            "**Antimicrobial Stewardship**: Targeted therapy reduces broad-spectrum antibiotic use"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Advantages Over Culture"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Results in 90 minutes vs. 24-72 hours",
+            "Detects bacteria regardless of viability",
+            "Not affected by prior antibiotic use",
+            "High sensitivity (can detect <1000 CFU/mL)",
+            "Simultaneous detection of multiple organisms"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "warning",
+          "text": "PCR does not provide antibiotic susceptibility results. Reflex culture may be needed for resistance testing."
+        }
+      ]
+    },
+    {
+      "id": "sample-collection-uti",
+      "title": "Urine Sample Collection and Handling",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Acceptable Sample Types"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Clean-catch midstream urine** (preferred for outpatients)",
+            "**Catheterized urine** (acceptable, preferred for inpatients)",
+            "**Suprapubic aspirate** (acceptable for pediatrics)",
+            "**Urine from indwelling catheter** (acceptable)",
+            "**Urine from nephrostomy tube** (acceptable)"
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Ileal conduit urine** (NOT recommended - contamination risk)",
+            "**24-hour urine collection** (NOT acceptable)",
+            "**Pooled urine specimens** (NOT acceptable)"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Clean-Catch Collection Procedure"
+        },
+        {
+          "type": "paragraph",
+          "text": "Proper collection minimizes contamination from skin flora:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Provide patient with sterile collection cup and cleansing wipes.",
+            "Instruct patient to cleanse genital area front to back.",
+            "Begin urination into toilet (discard first portion).",
+            "Mid-stream: collect 10-30 mL urine into sterile cup without stopping flow.",
+            "Finish urination into toilet.",
+            "Secure lid tightly without touching inside of cup or lid.",
+            "Label with patient name, date, time of collection."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "text": "First morning void provides highest bacterial concentration but is not required for PCR testing."
+        },
+        {
+          "type": "heading",
+          "text": "Catheterized Collection"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Do not collect from drainage bag (contaminated).",
+            "Clamp catheter below sample port for 10-15 minutes (allows urine to accumulate).",
+            "Cleanse sample port with alcohol swab.",
+            "Insert needle through port and aspirate 3-5 mL urine.",
+            "Transfer urine to sterile container.",
+            "Remove clamp from catheter."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Sample Storage and Stability"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Room Temperature**: Test within 2 hours (bacterial overgrowth occurs)",
+            "**Refrigerated (2-8°C)**: Stable for 48 hours",
+            "**Boric Acid Preservative Tube**: Stable at room temperature for 48 hours",
+            "**Frozen (-20°C)**: Stable for 6 months (for PCR only, not culture)",
+            "Allow frozen samples to thaw at room temperature before testing"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Pre-Analytical Quality Assessment"
+        },
+        {
+          "type": "paragraph",
+          "text": "Assess specimen quality before testing:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Volume**: Minimum 3 mL required",
+            "**Appearance**: Clear to cloudy acceptable, particulate matter acceptable",
+            "**Color**: Yellow to dark amber normal, red (blood) acceptable",
+            "**Odor**: Strong odor may indicate bacterial growth",
+            "**Contamination**: Reject specimens with fecal contamination",
+            "**Labeling**: Verify patient ID matches requisition",
+            "**Collection time**: Reject samples >2 hours old at room temperature (unless preserved)"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "warning",
+          "text": "Do not centrifuge urine before PCR testing. Bacteria may pellet, reducing sensitivity."
+        }
+      ]
+    },
+    {
+      "id": "uti-testing-procedure",
+      "title": "UTI Panel Testing Procedure",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Sample Preparation"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Bring refrigerated urine to room temperature.",
+            "Mix urine by gentle inversion 10 times (do not vortex).",
+            "Transfer 1 mL urine to a sterile microcentrifuge tube.",
+            "Centrifuge at 16,000 x g for 5 minutes.",
+            "Carefully remove and discard supernatant (bacterial pellet remains).",
+            "Resuspend pellet in 200 µL Lysis Buffer (provided in kit).",
+            "Vortex for 10 seconds to ensure complete resuspension.",
+            "Incubate at 95°C for 10 minutes (heat lysis).",
+            "Cool to room temperature.",
+            "Prepared lysate ready for PCR setup."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "text": "The UTI panel does not require nucleic acid extraction. Simple heat lysis releases DNA for PCR amplification."
+        },
+        {
+          "type": "heading",
+          "text": "PCR Plate Setup"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Thaw UTI Panel Master Mix at room temperature for 20 minutes.",
+            "Vortex master mix for 10 seconds and spin briefly.",
+            "Prepare enough master mix for samples + controls + 10% overage.",
+            "Aliquot 15 µL master mix per well into PCR plate.",
+            "Add 5 µL of prepared sample lysate to each well (total 20 µL).",
+            "Include positive control (provided in kit).",
+            "Include negative control (nuclease-free water).",
+            "Include extraction negative (lysis buffer only).",
+            "Seal plate with optical adhesive seal.",
+            "Centrifuge briefly (1000 x g, 1 minute) to remove bubbles."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Running the Assay"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Load sealed plate into Studio 7 Flex drawer.",
+            "Select 'New Run' > 'UTI Panel' from touchscreen.",
+            "Enter reagent lot number and expiration date.",
+            "Enter operator ID.",
+            "Review run parameters and sample layout.",
+            "Press 'Start Run'."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Thermal Cycling Conditions"
+        },
+        {
+          "type": "paragraph",
+          "text": "Automated protocol (reference only):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Initial Denaturation**: 95°C for 10 minutes",
+            "**Cycling** (40 cycles): 95°C for 15 seconds, 60°C for 1 minute (data collection)",
+            "**Total Run Time**: Approximately 90 minutes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uti-results",
+      "title": "UTI Result Interpretation",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Positive Result Criteria"
+        },
+        {
+          "type": "paragraph",
+          "text": "Report organism as DETECTED when:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Target-specific Ct ≤ 35.0",
+            "Exponential amplification curve",
+            "Human DNA control amplifies (Ct ≤ 32)",
+            "Positive control amplifies appropriately",
+            "Negative controls remain negative"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Negative Result Criteria"
+        },
+        {
+          "type": "paragraph",
+          "text": "Report as NOT DETECTED when:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "No amplification of bacterial targets (Ct > 35 or undetermined)",
+            "Human DNA control amplifies (confirms specimen adequacy)",
+            "All quality controls perform as expected"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Semi-Quantitative Results"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ct values correlate with bacterial load:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Ct < 25**: Very high bacterial load (>10^6 CFU/mL)",
+            "**Ct 25-30**: High bacterial load (10^5-10^6 CFU/mL)",
+            "**Ct 30-33**: Moderate bacterial load (10^4-10^5 CFU/mL)",
+            "**Ct 33-35**: Low bacterial load (10^3-10^4 CFU/mL)"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "text": "Traditional UTI diagnosis requires ≥10^5 CFU/mL. However, lower bacterial counts may be significant in symptomatic patients, particularly with clean-catch samples."
+        },
+        {
+          "type": "heading",
+          "text": "Multiple Organisms Detected"
+        },
+        {
+          "type": "paragraph",
+          "text": "When multiple organisms are detected:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Report all organisms detected",
+            "Polymicrobial infections occur in 10-15% of UTIs",
+            "Common combinations: E. coli + Enterococcus, E. coli + Klebsiella",
+            "Three or more organisms may suggest contamination or genital flora",
+            "Correlate with clinical presentation and consider repeat collection"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Invalid Results"
+        },
+        {
+          "type": "paragraph",
+          "text": "Result is INVALID when:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Human DNA control fails** (Ct > 32 or undetermined) - insufficient cells in sample, inhibition, or processing error",
+            "**Positive control fails** - reagent failure, protocol error",
+            "**Negative control positive** - contamination"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Corrective Actions"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Human DNA control failure, no bacterial targets**: Report as 'Insufficient specimen' - request new sample",
+            "**Human DNA control failure, bacterial targets detected**: Likely valid positive - report with comment about low cellular content",
+            "**Positive control failure**: Do not report any results - investigate reagents and repeat entire run",
+            "**Negative control positive**: Do not report results - investigate contamination and repeat"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Clinical Correlation"
+        },
+        {
+          "type": "paragraph",
+          "text": "Interpret results in clinical context:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Symptomatic patients**: Detection of uropathogen supports UTI diagnosis",
+            "**Asymptomatic patients**: Detected bacteria may represent colonization (asymptomatic bacteriuria)",
+            "**Skin flora organisms** (CoNS, Lactobacillus): May indicate contamination if low Ct values",
+            "**Catheterized patients**: Higher threshold for clinical significance (catheter colonization common)"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "warning",
+          "text": "Not all positive PCR results require antibiotic treatment. Clinical correlation is essential, particularly for asymptomatic patients."
+        }
+      ]
+    },
+    {
+      "id": "culture-reflex",
+      "title": "Reflex to Culture and Resistance Testing",
+      "content": [
+        {
+          "type": "heading",
+          "text": "When to Perform Reflex Culture"
+        },
+        {
+          "type": "paragraph",
+          "text": "Reflex urine culture is recommended when:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Patient has history of antibiotic-resistant organism",
+            "Patient has recent antibiotic treatment (within 30 days)",
+            "Patient has complicated UTI (pyelonephritis, sepsis)",
+            "Patient has structural urinary tract abnormality",
+            "Patient is immunocompromised",
+            "Patient has recurrent UTIs",
+            "PCR positive for Pseudomonas aeruginosa (high resistance rates)"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "text": "Many labs have automatic reflex protocols: save original urine and automatically set up culture for specific PCR results."
+        },
+        {
+          "type": "heading",
+          "text": "Limitations of PCR vs. Culture"
+        },
+        {
+          "type": "paragraph",
+          "text": "Understanding test limitations helps guide reflexive testing:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**PCR detects DNA**: Cannot distinguish live vs. dead bacteria",
+            "**No susceptibility data**: PCR does not provide antibiotic resistance information",
+            "**Limited pathogen panel**: Rare organisms not detected",
+            "**Yeast not detected**: Candida UTIs require culture",
+            "**Mixed flora**: Culture may help determine clinical significance"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Empiric Treatment Based on PCR"
+        },
+        {
+          "type": "paragraph",
+          "text": "PCR results can guide empiric antibiotic selection:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**E. coli, Proteus, Klebsiella**: Nitrofurantoin, TMP-SMX, fluoroquinolone",
+            "**Enterococcus**: Amoxicillin, nitrofurantoin",
+            "**Pseudomonas**: Fluoroquinolone, avoid nitrofurantoin",
+            "**Staphylococcus aureus**: Consider MRSA, may need vancomycin",
+            "**Multiple organisms**: Broad-spectrum pending culture results"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "warning",
+          "text": "Always consider local antibiogram data and patient-specific factors when selecting empiric therapy."
+        }
+      ]
+    }
+  ]
+}
+

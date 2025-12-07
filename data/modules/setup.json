@@ -1,0 +1,419 @@
+{
+  "id": "setup",
+  "title": "Machine Setup & Configuration",
+  "description": "Complete guide to unpacking, installing, configuring, and calibrating the Studio 7 Flex system for optimal performance.",
+  "duration": "60 minutes",
+  "sections": [
+    {
+      "id": "unpacking",
+      "title": "Unpacking and Installation",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Pre-Installation Requirements"
+        },
+        {
+          "type": "paragraph",
+          "text": "Before unpacking your Studio 7 Flex system, ensure your laboratory meets these requirements:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Space**: Minimum 24\" wide x 24\" deep x 18\" high clearance",
+            "**Benchtop**: Level, sturdy surface capable of supporting 45 lbs (20 kg)",
+            "**Electrical**: Dedicated 110-240V AC, 50/60 Hz outlet with ground",
+            "**Environment**: Temperature 15-30°C, humidity 20-80% non-condensing",
+            "**Network**: Ethernet connection for data transfer and remote access",
+            "**Clearance**: 6 inches on all sides for ventilation"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "warning",
+          "text": "Do not place the instrument in direct sunlight or near heat sources. Temperature fluctuations can affect performance."
+        },
+        {
+          "type": "heading",
+          "text": "Unpacking Procedure"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Inspect shipping container for visible damage. Document any damage with photos.",
+            "Carefully remove outer packaging and set aside for inspection.",
+            "Verify all components against packing list: main unit, power cable, USB cable, Ethernet cable, documentation, calibration certificate.",
+            "Remove protective tape and foam from instrument surfaces.",
+            "Save all packaging materials until system is verified operational (recommended 30 days).",
+            "Clean exterior surfaces with 70% isopropanol wipe."
+          ]
+        },
+        {
+          "type": "image-placeholder",
+          "alt": "Unpacked Studio 7 Flex components laid out on benchtop",
+          "caption": "Studio 7 Flex system components"
+        },
+        {
+          "type": "heading",
+          "text": "Physical Installation"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Place instrument on prepared benchtop location.",
+            "Level the instrument using adjustable feet. Use bubble level to verify.",
+            "Connect power cable to rear panel and plug into electrical outlet.",
+            "Connect Ethernet cable to network port.",
+            "Do not power on yet - software installation must be completed first."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hardware-components",
+      "title": "Hardware Components Overview",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Front Panel Components"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Studio 7 Flex front panel includes:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Power Button**: Press to power on/off (3-second press required for shutdown)",
+            "**Status LED**: Green (ready), Amber (warming up), Red (error)",
+            "**Drawer**: Sample plate compartment with automatic detection",
+            "**Touchscreen**: 7-inch color display for system control",
+            "**USB Port**: For data export and software updates",
+            "**Barcode Scanner**: Integrated reader for sample and reagent tracking"
+          ]
+        },
+        {
+          "type": "image-placeholder",
+          "alt": "Front panel of Studio 7 Flex with labeled components",
+          "caption": "Front panel component identification"
+        },
+        {
+          "type": "heading",
+          "text": "Sample Drawer and Plate Holder"
+        },
+        {
+          "type": "paragraph",
+          "text": "The sample drawer accommodates standard 96-well PCR plates:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Accepts standard semi-skirted or fully-skirted 96-well plates",
+            "Automatic plate detection when drawer is closed",
+            "Temperature-controlled drawer maintains samples at 4°C when idle",
+            "Optical quality sealing film required (clear, thickness 50-100 µm)",
+            "Maximum plate height: 15mm with seal"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "text": "Always use optical-grade adhesive seals or sealing film. Standard heat seals may interfere with fluorescence detection."
+        },
+        {
+          "type": "heading",
+          "text": "Rear Panel Connections"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Power Input**: IEC C14 connector, 100-240V AC",
+            "**Ethernet Port**: RJ45, supports 10/100/1000 Mbps",
+            "**USB Ports (2)**: Type A, USB 2.0/3.0 compatible",
+            "**Serial Port**: RS-232 for legacy equipment integration",
+            "**Ventilation Fans**: Do not block, maintain 6\" clearance"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Internal Components"
+        },
+        {
+          "type": "paragraph",
+          "text": "Understanding internal components helps with troubleshooting:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Peltier Block**: Thermoelectric temperature control system",
+            "**Optical System**: 5-channel LED excitation and CCD detection",
+            "**Cooling System**: Active fan cooling for rapid temperature cycling",
+            "**Control Board**: Main computer and control electronics"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "danger",
+          "text": "Never open the instrument housing. No user-serviceable parts inside. Contact ThermoFisher service for internal issues."
+        }
+      ]
+    },
+    {
+      "id": "software-installation",
+      "title": "Software Installation and Configuration",
+      "content": [
+        {
+          "type": "heading",
+          "text": "System Requirements"
+        },
+        {
+          "type": "paragraph",
+          "text": "Control software can run on the integrated touchscreen or external computer:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Operating System**: Windows 10/11 Professional (64-bit)",
+            "**Processor**: Intel Core i5 or equivalent, minimum 2.0 GHz",
+            "**RAM**: Minimum 8 GB, recommended 16 GB",
+            "**Storage**: 100 GB available hard drive space",
+            "**Display**: 1920x1080 resolution minimum",
+            "**Network**: Wired Ethernet connection (wireless not recommended)"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Software Installation Steps"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Insert Studio 7 Flex software installation USB or download from ThermoFisher support portal.",
+            "Run 'Studio7Flex_Setup.exe' as administrator.",
+            "Accept license agreement and select installation directory (default C:\\Program Files\\ThermoFisher\\Studio7Flex).",
+            "Select components to install: Control Software, Data Analysis, LIS Interface (optional).",
+            "Installation will take approximately 15-20 minutes.",
+            "Restart computer when prompted.",
+            "Launch 'Studio 7 Flex Control' from desktop shortcut."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "text": "ThermoFisher recommends installing software on external computer rather than using integrated touchscreen for complex analyses and long-term data storage."
+        },
+        {
+          "type": "heading",
+          "text": "First-Time Configuration"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Launch Studio 7 Flex Control software.",
+            "Click 'Setup' > 'Connect Instrument'.",
+            "Select connection method: Direct USB or Network (enter IP address).",
+            "Instrument will auto-detect and display serial number.",
+            "Click 'Connect' - status should change to 'Connected'.",
+            "Go to 'Setup' > 'System Settings' to configure basic parameters."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Essential Settings Configuration"
+        },
+        {
+          "type": "paragraph",
+          "text": "Configure these settings during initial setup:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Laboratory Information**: Name, address, CLIA number",
+            "**Date/Time**: Set to local time, enable NTP synchronization if networked",
+            "**Data Storage**: Configure auto-export location and retention policy",
+            "**User Accounts**: Create operator accounts with appropriate permissions",
+            "**Audit Trail**: Enable comprehensive logging for regulatory compliance",
+            "**Network Settings**: Static IP recommended for LIS integration",
+            "**Notification Settings**: Configure email alerts for run completion/errors"
+          ]
+        },
+        {
+          "type": "image-placeholder",
+          "alt": "Software configuration screen showing system settings",
+          "caption": "Studio 7 Flex Control software settings panel"
+        }
+      ]
+    },
+    {
+      "id": "calibration",
+      "title": "Initial Calibration Procedures",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Why Calibration Matters"
+        },
+        {
+          "type": "paragraph",
+          "text": "Proper calibration ensures accurate temperature control and fluorescence detection. Studio 7 Flex is factory-calibrated, but verification is required after installation."
+        },
+        {
+          "type": "heading",
+          "text": "Temperature Calibration Verification"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "From main menu, select 'Service' > 'Temperature Verification'.",
+            "Load empty calibrated 96-well plate (provided with system).",
+            "The system will cycle through test temperatures: 4°C, 60°C, 95°C.",
+            "Process takes approximately 30 minutes.",
+            "Results displayed as measured vs. target temperature.",
+            "Acceptable range: ±0.5°C at all test points.",
+            "If out of range, contact ThermoFisher service - do not attempt adjustment."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "text": "Temperature calibration verification should be performed quarterly or after any instrument movement."
+        },
+        {
+          "type": "heading",
+          "text": "Optical Calibration"
+        },
+        {
+          "type": "paragraph",
+          "text": "Optical calibration standardizes fluorescence detection across all wells and channels:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Obtain optical calibration plate kit (order separately, part #SF-CAL-001).",
+            "Load plate according to kit instructions (specific wells contain calibrators).",
+            "Select 'Service' > 'Optical Calibration'.",
+            "Follow on-screen prompts to run calibration protocol.",
+            "Calibration takes approximately 15 minutes.",
+            "System will automatically apply correction factors.",
+            "Save calibration report to quality control file.",
+            "Optical calibration valid for 6 months or 500 runs, whichever comes first."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Performance Qualification (PQ)"
+        },
+        {
+          "type": "paragraph",
+          "text": "After calibration, perform PQ testing to verify system performance:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Obtain PQ test kit from ThermoFisher.",
+            "Prepare samples according to PQ protocol.",
+            "Run samples using standard assay protocols.",
+            "Analyze results against acceptance criteria in PQ documentation.",
+            "All QC samples must meet specified performance parameters.",
+            "Document results and retain in quality assurance file.",
+            "System ready for patient testing after successful PQ."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "success",
+          "text": "Congratulations! After successful PQ, your Studio 7 Flex system is qualified for patient testing."
+        }
+      ]
+    },
+    {
+      "id": "user-accounts",
+      "title": "User Account Management",
+      "content": [
+        {
+          "type": "heading",
+          "text": "User Roles and Permissions"
+        },
+        {
+          "type": "paragraph",
+          "text": "Studio 7 Flex supports role-based access control:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Administrator**: Full system access, can manage users and settings",
+            "**Supervisor**: Run tests, review results, cannot change system settings",
+            "**Operator**: Run tests only, cannot review or release results",
+            "**Service**: ThermoFisher service personnel only, calibration and maintenance access"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Creating User Accounts"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Log in as Administrator.",
+            "Navigate to 'Setup' > 'User Management'.",
+            "Click 'Add New User'.",
+            "Enter user details: full name, username, email.",
+            "Assign appropriate role based on job responsibilities.",
+            "Set password requirements: minimum 8 characters, mix of letters/numbers.",
+            "Enable two-factor authentication (recommended for administrators).",
+            "Set account expiration for temporary users (e.g., trainees).",
+            "Click 'Save' to create account."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "warning",
+          "text": "Never share user accounts. Each operator must have individual credentials for proper audit trail."
+        },
+        {
+          "type": "heading",
+          "text": "Password Policy"
+        },
+        {
+          "type": "paragraph",
+          "text": "Implement strong password requirements for regulatory compliance:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Minimum 8 characters, 12+ recommended",
+            "Require upper and lowercase letters",
+            "Require at least one number",
+            "Require at least one special character",
+            "Password expiration every 90 days",
+            "Cannot reuse last 5 passwords",
+            "Account locks after 5 failed login attempts"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Audit Trail"
+        },
+        {
+          "type": "paragraph",
+          "text": "All user actions are logged in the audit trail:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Login/logout events with timestamps",
+            "Configuration changes with before/after values",
+            "Test runs with operator identification",
+            "Result reviews and modifications",
+            "QC result entry and approval",
+            "Software updates and calibrations"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "text": "Audit trail records are tamper-proof and must be retained for minimum 2 years per CLIA requirements."
+        }
+      ]
+    }
+  ]
+}
+

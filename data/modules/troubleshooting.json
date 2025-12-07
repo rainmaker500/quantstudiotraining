@@ -1,0 +1,771 @@
+{
+  "id": "troubleshooting",
+  "title": "Troubleshooting & Quality Control",
+  "description": "Comprehensive guide to identifying and resolving common issues, interpreting error codes, implementing quality control procedures, and maintaining documentation.",
+  "duration": "70 minutes",
+  "sections": [
+    {
+      "id": "error-codes",
+      "title": "Common Error Codes and Solutions",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Understanding Studio 7 Flex Error Codes"
+        },
+        {
+          "type": "paragraph",
+          "text": "Error codes are displayed on the touchscreen when system issues occur. Each code indicates a specific problem area and potential solutions."
+        },
+        {
+          "type": "heading",
+          "text": "Temperature-Related Errors"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Error T-001: Temperature Control Failure**"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Symptom**: Unable to reach or maintain target temperature",
+            "**Possible Causes**: Peltier module failure, cooling fan blocked, ambient temperature too high",
+            "**Actions**: Check ventilation clearance (6\" required), verify fans running, check room temperature (<30°C), contact service if persists"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Error T-002: Temperature Sensor Error**"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Symptom**: Temperature reading out of range or erratic",
+            "**Possible Causes**: Sensor malfunction, loose connection",
+            "**Actions**: Power cycle instrument, verify no external heat sources nearby, contact service for sensor replacement"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Error T-003: Overtemperature Condition**"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Symptom**: System exceeds safe temperature limits",
+            "**Possible Causes**: Cooling system failure, blocked ventilation",
+            "**Actions**: IMMEDIATELY power off system, check for blocked vents, allow to cool for 30 minutes, inspect cooling fans, contact service before restarting"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "danger",
+          "text": "Never attempt to restart system after overtemperature error without service inspection. Component damage may have occurred."
+        },
+        {
+          "type": "heading",
+          "text": "Optical System Errors"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Error O-001: Optical Calibration Required**"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Symptom**: System indicates expired calibration",
+            "**Actions**: Order calibration kit, run optical calibration procedure, cannot run patient samples until calibrated"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Error O-002: Fluorescence Signal Out of Range**"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Symptom**: Abnormally high or low fluorescence readings",
+            "**Possible Causes**: Optical contamination, damaged optical components, incorrect plate type",
+            "**Actions**: Clean optical surfaces, verify correct plate and seal type, run blank plate to check baseline, contact service if baseline abnormal"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Error O-003: LED Failure**"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Symptom**: One or more detection channels not functioning",
+            "**Actions**: Contact ThermoFisher service for LED replacement, do not attempt to run samples"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Mechanical Errors"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Error M-001: Drawer Position Error**"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Symptom**: Drawer fails to open or close properly",
+            "**Possible Causes**: Plate positioned incorrectly, debris in drawer mechanism",
+            "**Actions**: Remove plate, inspect drawer for obstructions, clean drawer mechanism, manually close drawer slowly, power cycle if needed"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Error M-002: Plate Not Detected**"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Symptom**: System does not recognize plate after drawer closure",
+            "**Actions**: Verify plate fully seated in drawer, check plate type compatibility, clean optical sensor in drawer, try different plate"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Software and Communication Errors"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Error S-001: Communication Failure**"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Symptom**: Computer cannot connect to instrument",
+            "**Actions**: Verify network/USB cable connected, check IP address settings, restart software, power cycle instrument, verify firewall settings"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Error S-002: Data Storage Full**"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Symptom**: Cannot start new run, insufficient disk space",
+            "**Actions**: Export and archive old run files, delete runs beyond retention period, free up disk space (maintain >20% free)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Error S-003: Software Version Mismatch**"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Symptom**: Instrument firmware and control software incompatible",
+            "**Actions**: Update both to latest compatible versions from ThermoFisher support portal, consult compatibility matrix"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "failed-runs",
+      "title": "Failed Run Analysis and Troubleshooting",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Systematic Approach to Failed Runs"
+        },
+        {
+          "type": "paragraph",
+          "text": "When a run fails or produces invalid results, follow this systematic troubleshooting approach:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Review error messages and error log.",
+            "Examine QC results (positive control, negative control, internal controls).",
+            "Inspect amplification curves for patterns.",
+            "Review sample preparation and plate setup procedures.",
+            "Check reagent lot numbers, expiration dates, storage conditions.",
+            "Verify correct protocol was selected.",
+            "Document all findings in troubleshooting log.",
+            "Implement corrective actions and repeat if appropriate."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Scenario 1: All Samples Failed"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Observations**: No amplification in any sample, including positive control"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Most Likely Causes**:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Master mix not added to plate",
+            "Wrong thermal cycling protocol selected",
+            "Master mix degraded (improper storage, expired)",
+            "Thermal cycler malfunction"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Troubleshooting Steps**:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Review plate setup worksheet - was master mix added?",
+            "Check run report - verify correct protocol was selected.",
+            "Verify master mix expiration date and lot number.",
+            "Check master mix storage log - proper freezer temperature?",
+            "Run temperature verification test to check thermal system.",
+            "Repeat run with fresh master mix aliquot and verified protocol."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Scenario 2: Positive Control Failed"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Observations**: Samples may or may not amplify, but positive control shows no amplification"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Most Likely Causes**:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Positive control degraded or expired",
+            "Positive control not added to plate",
+            "Wrong well designated as positive control in software",
+            "Master mix degraded"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Critical Action**: DO NOT REPORT ANY RESULTS from this run, even if samples appear positive."
+        },
+        {
+          "type": "heading",
+          "text": "Scenario 3: Negative Control Positive"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Observations**: Negative control (water or buffer) shows amplification"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Most Likely Causes**:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Contamination during plate setup",
+            "Contaminated master mix or water",
+            "Amplicon contamination in laboratory",
+            "Aerosol transfer from high-positive samples"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Critical Actions**:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "DO NOT REPORT ANY RESULTS from this run.",
+            "Decontaminate all work surfaces with 10% bleach.",
+            "Replace all reagents with fresh aliquots from new stock.",
+            "Review and reinforce contamination control procedures with staff.",
+            "Consider UV treatment of pre-PCR area if available.",
+            "Repeat run with new reagents and enhanced contamination precautions.",
+            "Document contamination event and corrective actions taken."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "danger",
+          "text": "Contamination is the most serious error in molecular testing. Never compromise on contamination investigation."
+        },
+        {
+          "type": "heading",
+          "text": "Scenario 4: Erratic or Inconsistent Results"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Observations**: Some replicates positive, others negative; Ct values highly variable; inconsistent with previous patterns"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Most Likely Causes**:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Pipetting errors (bubbles, incomplete mixing)",
+            "Plate seal issues (incomplete seal, bubbles)",
+            "Sample inhibition (some wells more than others)",
+            "Thermal uniformity issues",
+            "Reagent mixing problems"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Troubleshooting Steps**:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Inspect amplification curves - look for exponential vs. irregular patterns.",
+            "Check plate seal - any bubbles or incomplete seal areas?",
+            "Review pipetting technique with operator.",
+            "Ensure master mix was properly mixed before dispensing.",
+            "Run temperature uniformity test.",
+            "Consider sample dilution if inhibition suspected.",
+            "Repeat with careful attention to technique."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Scenario 5: High Background Fluorescence"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Observations**: High fluorescence in all wells before amplification begins; difficult to distinguish positive from negative"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Most Likely Causes**:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Optical contamination (oil, fingerprints on window)",
+            "Wrong seal type (non-optical seal)",
+            "Plate type incompatibility",
+            "Optical system needs calibration"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Actions**:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Clean optical window in drawer with lens paper and ethanol.",
+            "Verify optical-grade adhesive seal is used.",
+            "Confirm plate type is compatible (check lot number vs. approved list).",
+            "Run optical calibration if due.",
+            "Run blank plate (water only) to check baseline fluorescence."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contamination-prevention",
+      "title": "Contamination Prevention and Control",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Contamination in Molecular Diagnostics"
+        },
+        {
+          "type": "paragraph",
+          "text": "PCR is exquisitely sensitive - can detect single molecules of DNA. This sensitivity also makes it vulnerable to contamination from previously amplified products (amplicons)."
+        },
+        {
+          "type": "heading",
+          "text": "Sources of Contamination"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Amplicon contamination**: Most serious - PCR products from previous runs",
+            "**Sample-to-sample**: Transfer between samples during pipetting",
+            "**Environmental**: Aerosols settling on surfaces or reagents",
+            "**Reagent contamination**: Contaminated master mix, water, or controls",
+            "**Carryover**: Equipment contamination (pipettes, work surfaces)"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Laboratory Workflow and Zoning"
+        },
+        {
+          "type": "paragraph",
+          "text": "Implement unidirectional workflow to prevent contamination:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "**Zone 1 (Reagent Preparation)**: Master mix and reagent aliquoting only",
+            "**Zone 2 (Sample Preparation)**: Nucleic acid extraction and sample processing",
+            "**Zone 3 (Amplification Setup)**: Combine samples and master mix",
+            "**Zone 4 (Amplification and Detection)**: Studio 7 Flex instrument location",
+            "**Zone 5 (Post-Amplification)**: Optional - for gel electrophoresis or other downstream work"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "warning",
+          "text": "NEVER bring amplified products (from Zone 4/5) back to Zones 1-3. This is the #1 rule of contamination prevention."
+        },
+        {
+          "type": "heading",
+          "text": "Standard Contamination Control Practices"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Separate Rooms**: Ideally, pre- and post-PCR in different rooms",
+            "**Dedicated Equipment**: Separate pipettes for each zone, never cross-contaminate",
+            "**PPE Changes**: Change gloves between samples and between zones",
+            "**Directional Airflow**: Post-PCR area under negative pressure if possible",
+            "**Filter Tips**: Always use aerosol-barrier filter tips",
+            "**Cleaning Protocols**: Daily decontamination with 10% bleach",
+            "**UV Treatment**: UV light in hoods and on surfaces (when unoccupied)",
+            "**Reagent Aliquoting**: Never pipette from stock bottles - use aliquots",
+            "**Stock Protection**: Store master mix stocks away from work areas"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Decontamination Procedures"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Daily Decontamination**:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Clean all work surfaces with 10% bleach solution.",
+            "Allow 10 minutes contact time.",
+            "Wipe with water to remove bleach residue.",
+            "Clean pipettes externally with bleach, then water.",
+            "UV treat biosafety hoods for 15-30 minutes.",
+            "Clean floors and walls in work areas weekly."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**After Contamination Event**:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Stop all work immediately.",
+            "Remove all open reagents - discard or seal and decontaminate exterior.",
+            "Spray all surfaces with 10% bleach - allow 30 minutes contact time.",
+            "Remove and autoclave or discard any contaminated materials.",
+            "UV treat area for 2-4 hours if available.",
+            "Do not resume work until decontamination complete and documented.",
+            "Open fresh reagent aliquots from stock.",
+            "Run negative control panel to verify decontamination success."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "text": "Include molecular-grade DNase/RNase cleaning solutions in your regular cleaning rotation for added protection."
+        }
+      ]
+    },
+    {
+      "id": "qc-procedures",
+      "title": "Quality Control Procedures and Documentation",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Comprehensive Quality Control Program"
+        },
+        {
+          "type": "paragraph",
+          "text": "A robust QC program ensures accurate, reliable results and regulatory compliance:"
+        },
+        {
+          "type": "heading",
+          "text": "Internal Quality Controls"
+        },
+        {
+          "type": "paragraph",
+          "text": "Run with every sample:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Purpose**: Monitors extraction efficiency and detects PCR inhibition",
+            "**Type**: Housekeeping gene (RNase P, beta-actin) or spiked synthetic control",
+            "**Acceptance**: Must amplify within expected range (consult package insert)",
+            "**Failure**: Indicates insufficient sample, processing error, or inhibition"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "External Quality Controls"
+        },
+        {
+          "type": "paragraph",
+          "text": "Run daily or with each batch:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Positive Control**: Contains target at defined concentration",
+            "**Purpose**: Verifies reagents and protocol functioning correctly",
+            "**Acceptance**: Must amplify within expected Ct range (typically ±2 Ct from mean)",
+            "**Failure**: Do not report any results - investigate reagents/protocol",
+            "**Negative Control**: Contains no target (water or negative matrix)",
+            "**Purpose**: Detects contamination",
+            "**Acceptance**: Must not amplify",
+            "**Failure**: Contamination present - do not report results"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Third-Party Quality Control"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Purchase from independent QC manufacturer",
+            "Run daily or per lab policy (minimum weekly)",
+            "Log lot number and expiration date",
+            "Plot results on Levey-Jennings chart",
+            "Investigate trends or shifts",
+            "Document corrective actions"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Levey-Jennings Charts"
+        },
+        {
+          "type": "paragraph",
+          "text": "Monitor QC trends over time:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Plot positive control Ct value for each run.",
+            "Calculate mean and standard deviation from 20-30 data points.",
+            "Draw control limits at ±1SD, ±2SD, ±3SD.",
+            "Review charts weekly for trends.",
+            "Apply Westgard rules for rejection criteria."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "text": "Westgard Rules: 1-3s (one value >3SD = reject), 2-2s (two consecutive >2SD = reject), R-4s (range >4SD = reject), 10-x (10 consecutive on one side of mean = reject)"
+        },
+        {
+          "type": "heading",
+          "text": "Proficiency Testing"
+        },
+        {
+          "type": "paragraph",
+          "text": "Required for CLIA certification:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Enroll in CAP or other approved PT program",
+            "Test PT samples as unknowns using routine methods",
+            "Submit results by deadline",
+            "Review graded results and implement corrective actions if failed",
+            "Document all PT activities",
+            "PT required minimum twice per year for each analyte"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Equipment Quality Control"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Pipettes**: Calibrate annually or per manufacturer",
+            "**Freezers/Refrigerators**: Monitor temperature daily, log results",
+            "**Centrifuges**: Verify speed and temperature quarterly",
+            "**Balances**: Calibrate annually with certified weights",
+            "**Studio 7 Flex**: Temperature verification quarterly, optical calibration every 6 months"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "documentation",
+      "title": "Documentation Requirements and Record Retention",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Required Documentation for Molecular Testing"
+        },
+        {
+          "type": "paragraph",
+          "text": "Comprehensive documentation is essential for regulatory compliance and quality management:"
+        },
+        {
+          "type": "heading",
+          "text": "Standard Operating Procedures (SOPs)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Written procedures for all testing processes",
+            "Include: purpose, principle, specimen requirements, reagents, equipment, procedure steps, QC, calculations, result interpretation, limitations, references",
+            "Review and update annually or when procedures change",
+            "All staff must be trained on current SOPs",
+            "Version control with effective dates",
+            "Archive superseded versions"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Run Records"
+        },
+        {
+          "type": "paragraph",
+          "text": "For each run, document:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Date and time of run",
+            "Patient identifiers and sample information",
+            "Reagent lot numbers and expiration dates",
+            "Control lot numbers and expiration dates",
+            "Operator identification",
+            "Instrument identification and cycle count",
+            "Protocol/assay version",
+            "Raw data (Ct values, amplification curves)",
+            "QC results and acceptance",
+            "Any deviations from SOP",
+            "Result interpretation",
+            "Reviewer signature and date"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "text": "Most information automatically captured by Studio 7 Flex software, but manual documentation may be needed for paper backup."
+        },
+        {
+          "type": "heading",
+          "text": "Quality Control Records"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Daily QC logs with acceptance/rejection criteria",
+            "Levey-Jennings charts with review signatures",
+            "Out-of-control investigations and corrective actions",
+            "Proficiency testing results and reports",
+            "Validation and verification studies",
+            "Competency assessments"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Maintenance and Calibration Records"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Daily, weekly, monthly maintenance logs",
+            "Preventive maintenance service records",
+            "Calibration certificates and verification results",
+            "Temperature logs for freezers/refrigerators",
+            "Equipment function checks",
+            "Service and repair records"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Training Records"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Initial training documentation for each procedure",
+            "Competency assessment records (initial and annual)",
+            "Continuing education records",
+            "Safety training documentation",
+            "Training on new procedures or equipment"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Record Retention Requirements"
+        },
+        {
+          "type": "paragraph",
+          "text": "CLIA minimum retention periods:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Patient Test Results**: 2 years",
+            "**QC Records**: 2 years",
+            "**Proficiency Testing**: 2 years",
+            "**Equipment Maintenance**: 2 years",
+            "**Personnel Records**: 2 years after separation",
+            "**SOPs**: Current + 2 years for superseded versions",
+            "**Validation Studies**: Life of test + 2 years"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "warning",
+          "text": "Some states or accrediting agencies may require longer retention. Always follow the most stringent requirement."
+        },
+        {
+          "type": "heading",
+          "text": "Electronic Records and Data Integrity"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Implement regular data backup procedures",
+            "Store backups off-site or in cloud",
+            "Verify backup integrity monthly",
+            "Maintain audit trails for electronic records",
+            "Protect with user authentication and access controls",
+            "Document data security measures",
+            "Have disaster recovery plan"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Audit and Inspection Preparedness"
+        },
+        {
+          "type": "paragraph",
+          "text": "Be prepared for regulatory inspections:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Organize all required documents in logical filing system.",
+            "Ensure all records are complete and signed.",
+            "Resolve any outstanding QC issues before inspection.",
+            "Review all SOPs for accuracy and currency.",
+            "Verify staff competency assessments are up to date.",
+            "Check that all equipment maintenance is current.",
+            "Conduct self-audits quarterly to identify gaps.",
+            "Designate inspection coordinator familiar with all procedures."
+          ]
+        }
+      ]
+    }
+  ]
+}
+

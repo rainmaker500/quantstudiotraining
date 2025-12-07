@@ -1,0 +1,590 @@
+{
+  "id": "respiratory",
+  "title": "Respiratory Panel Testing",
+  "description": "Comprehensive guide to running respiratory pathogen panels including sample prep, assay setup, result interpretation, and troubleshooting.",
+  "duration": "75 minutes",
+  "sections": [
+    {
+      "id": "panel-overview",
+      "title": "Respiratory Panel Overview",
+      "content": [
+        {
+          "type": "heading",
+          "text": "What is the Respiratory Panel?"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Studio 7 Flex Respiratory Panel is a multiplex real-time PCR assay that simultaneously detects and identifies common respiratory viral and bacterial pathogens from a single nasopharyngeal swab specimen. This comprehensive panel enables rapid diagnosis of respiratory infections, improving patient care and infection control."
+        },
+        {
+          "type": "heading",
+          "text": "Pathogens Detected"
+        },
+        {
+          "type": "paragraph",
+          "text": "The panel detects the following targets:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Influenza A** (including H1N1, H3N2 subtypes)",
+            "**Influenza B** (Victoria and Yamagata lineages)",
+            "**Respiratory Syncytial Virus (RSV)** A and B",
+            "**SARS-CoV-2** (COVID-19, multiple variants)",
+            "**Adenovirus** (multiple serotypes)",
+            "**Human Metapneumovirus (hMPV)**",
+            "**Parainfluenza Virus** types 1, 2, 3, 4",
+            "**Rhinovirus/Enterovirus** (combined detection)",
+            "**Coronavirus** (229E, HKU1, NL63, OC43)",
+            "**Mycoplasma pneumoniae**",
+            "**Chlamydophila pneumoniae**",
+            "**Bordetella pertussis** (whooping cough)"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "text": "The panel also includes an internal control (RNase P) to verify sample quality and proper extraction."
+        },
+        {
+          "type": "heading",
+          "text": "Clinical Applications"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Emergency Department**: Rapid diagnosis for treatment decisions",
+            "**Hospital Admission**: Appropriate isolation precautions",
+            "**Outbreak Investigation**: Quick identification of causative agent",
+            "**Antimicrobial Stewardship**: Avoid unnecessary antibiotics for viral infections",
+            "**Pediatric Care**: Comprehensive testing from single sample (limited volume)",
+            "**Immunocompromised Patients**: Early detection of respiratory pathogens"
+          ]
+        },
+        {
+          "type": "image-placeholder",
+          "alt": "Chart showing respiratory pathogens detected by the panel",
+          "caption": "Studio 7 Flex Respiratory Panel targets"
+        }
+      ]
+    },
+    {
+      "id": "sample-preparation",
+      "title": "Sample Collection and Preparation",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Acceptable Sample Types"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Nasopharyngeal swab** (NP) - preferred specimen",
+            "**Oropharyngeal swab** (OP) - acceptable",
+            "**Combined NP/OP swab** - acceptable",
+            "**Nasal aspirate** - acceptable",
+            "**Bronchoalveolar lavage (BAL)** - acceptable for lower respiratory samples",
+            "**Sputum** - not recommended due to PCR inhibitors"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Collection Procedure (Nasopharyngeal Swab)"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Use only flocked swabs with flexible shaft (provided in collection kit).",
+            "Tilt patient's head back slightly.",
+            "Insert swab into nostril parallel to palate (not upward).",
+            "Advance swab until resistance is met at nasopharynx (approximately 5-7 cm in adults).",
+            "Rotate swab gently 3-5 times against nasopharynx wall.",
+            "Remove swab slowly while rotating.",
+            "Immediately place swab in viral transport medium (VTM).",
+            "Break off swab shaft at scoreline and secure tube cap."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "warning",
+          "text": "Poor collection technique is the #1 cause of false negative results. Proper swab technique is critical!"
+        },
+        {
+          "type": "heading",
+          "text": "Sample Transport and Storage"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Transport**: Samples in VTM stable at room temperature for 4 hours",
+            "**Refrigerated (2-8°C)**: Stable for 48 hours",
+            "**Frozen (-20°C)**: Stable for 1 month",
+            "**Frozen (-70°C)**: Stable for 6 months",
+            "**Do not freeze/thaw more than twice**: Viral titer decreases",
+            "Label samples with patient ID, date/time of collection, specimen type"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Nucleic Acid Extraction"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Studio 7 Flex system uses automated extraction with the ThermoFisher MagMAX kit:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Bring sample to room temperature if refrigerated/frozen.",
+            "Vortex sample for 10 seconds.",
+            "Transfer 200 µL of sample to extraction plate well.",
+            "Add 20 µL of Internal Control to each sample well.",
+            "Load extraction plate into automated extraction system.",
+            "Select 'Respiratory Panel Extraction' protocol.",
+            "Run time: approximately 30 minutes for 96 samples.",
+            "Extracted nucleic acids eluted in 50 µL buffer.",
+            "Use immediately or store at -20°C for up to 24 hours."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "text": "Add internal control BEFORE extraction, not after. This monitors the entire process from extraction through PCR."
+        },
+        {
+          "type": "heading",
+          "text": "Pre-Analytical Quality Assessment"
+        },
+        {
+          "type": "paragraph",
+          "text": "Assess sample quality before testing:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Volume**: Minimum 1 mL of VTM required",
+            "**Clarity**: Samples may be cloudy (mucus) - acceptable",
+            "**Blood**: Light pink tinge acceptable, heavy blood contamination may inhibit",
+            "**Labeling**: Verify patient ID matches requisition",
+            "**Integrity**: Reject leaking tubes or tubes without VTM",
+            "**Age**: Reject samples >48 hours old at room temperature"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assay-setup",
+      "title": "Running the Respiratory Panel Assay",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Reagent Preparation"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Remove Respiratory Panel Master Mix from -20°C freezer.",
+            "Thaw at room temperature for 30 minutes OR 15 minutes in 37°C heat block.",
+            "Vortex gently for 10 seconds to mix.",
+            "Spin briefly to collect contents at bottom of tube.",
+            "Check expiration date on kit box and master mix tube.",
+            "Verify lot number matches what is recorded in QC log.",
+            "Keep master mix on ice during plate setup."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "warning",
+          "text": "Do not mix reagents from different lot numbers in the same run. This will invalidate results."
+        },
+        {
+          "type": "heading",
+          "text": "PCR Plate Setup"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Label a new 96-well PCR plate with run number and date.",
+            "Calculate total reactions needed: samples + controls + 10% overage.",
+            "Prepare master mix: Add 15 µL master mix per reaction to reservoir.",
+            "Using multichannel pipette, dispense 15 µL master mix to each well.",
+            "Add 5 µL of extracted sample to appropriate wells (final volume 20 µL).",
+            "Include positive control in well H1 (provided in kit).",
+            "Include negative control in well H2 (nuclease-free water).",
+            "Include extraction negative control from extraction run.",
+            "Seal plate with optical adhesive seal (included in kit).",
+            "Inspect seal for bubbles - press out any air trapped."
+          ]
+        },
+        {
+          "type": "image-placeholder",
+          "alt": "96-well plate layout showing sample placement and controls",
+          "caption": "Recommended plate layout for respiratory panel testing"
+        },
+        {
+          "type": "heading",
+          "text": "Loading and Starting the Run"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Power on Studio 7 Flex system if not already on (takes 5 minutes to warm up).",
+            "Verify system status is 'Ready' (green indicator).",
+            "Press drawer button to open sample compartment.",
+            "Place sealed PCR plate in drawer, ensuring proper orientation (A1 in upper-left).",
+            "Close drawer - system will auto-detect plate.",
+            "On touchscreen, select 'New Run' > 'Respiratory Panel'.",
+            "Scan or enter reagent lot number and expiration date.",
+            "Enter operator ID and any required notes.",
+            "Review run setup screen: verify sample count, protocol, estimated time.",
+            "Press 'Start Run' to begin."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Thermal Cycling Parameters"
+        },
+        {
+          "type": "paragraph",
+          "text": "The respiratory panel uses the following cycling conditions (automatic, for reference only):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**RT Step**: 50°C for 15 minutes (reverse transcription)",
+            "**Initial Denaturation**: 95°C for 2 minutes",
+            "**Cycling** (40 cycles): 95°C for 15 seconds, 60°C for 45 seconds (data collection)",
+            "**Total Run Time**: Approximately 90 minutes",
+            "**Cooling**: Plate cooled to 4°C upon completion"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "During the Run"
+        },
+        {
+          "type": "paragraph",
+          "text": "While the run is in progress:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Monitor status screen - shows cycle number and estimated time remaining",
+            "System is locked during run - drawer cannot be opened",
+            "Amplification curves displayed in real-time (optional monitoring)",
+            "Email notification sent upon run completion (if configured)",
+            "Do not power off or disconnect system during run",
+            "If error occurs, document error code and contact supervisor"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "text": "The Studio 7 Flex can run unattended. Many labs set up runs at end of day and review results next morning."
+        }
+      ]
+    },
+    {
+      "id": "result-interpretation",
+      "title": "Result Interpretation and Reporting",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Understanding Ct Values"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Cycle threshold (Ct) value is the number of PCR cycles required for fluorescent signal to exceed background threshold. Lower Ct = more target nucleic acid present."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Ct < 30**: Strong positive (high viral load)",
+            "**Ct 30-35**: Moderate positive (moderate viral load)",
+            "**Ct 35-40**: Weak positive (low viral load) - confirm if clinically relevant",
+            "**Ct > 40 or 'Undetermined'**: Negative (no amplification detected)"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Positive Result Criteria"
+        },
+        {
+          "type": "paragraph",
+          "text": "A sample is reported as POSITIVE for a pathogen when:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Target-specific amplification curve has exponential shape",
+            "Ct value ≤ 37.0 for respiratory targets",
+            "Internal control (RNase P) amplifies (Ct ≤ 35)",
+            "Positive control amplifies appropriately (Ct 25-30)",
+            "Negative controls remain negative (no Ct value)"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Negative Result Criteria"
+        },
+        {
+          "type": "paragraph",
+          "text": "A sample is reported as NEGATIVE when:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "No amplification detected for any pathogen targets (Ct > 40)",
+            "Internal control amplifies appropriately (Ct ≤ 35)",
+            "All quality controls perform as expected"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "warning",
+          "text": "A negative result does not rule out respiratory infection. Patient may have pathogen below limit of detection or infection with organism not on panel."
+        },
+        {
+          "type": "heading",
+          "text": "Invalid Results"
+        },
+        {
+          "type": "paragraph",
+          "text": "A result is INVALID and cannot be reported when:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Internal control fails** (Ct > 35 or undetermined) - indicates insufficient sample, extraction failure, or PCR inhibition",
+            "**Positive control fails** - indicates reagent or protocol problem",
+            "**Negative control positive** - indicates contamination",
+            "**Atypical amplification curve** - may indicate non-specific amplification"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Corrective Actions for Invalid Results"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**IC failure, target negative**: Request new specimen with proper collection technique",
+            "**IC failure, target positive**: Dilute extract 1:10 and retest (may be inhibited)",
+            "**Positive control failure**: Do not report any results - investigate reagents, check expiration dates, rerun with fresh reagents",
+            "**Negative control positive**: Do not report results - indicates contamination, repeat entire run with new reagents in clean area"
+          ]
+        },
+        {
+          "type": "image-placeholder",
+          "alt": "Amplification curves showing positive, negative, and invalid results",
+          "caption": "Example amplification curves for result interpretation"
+        },
+        {
+          "type": "heading",
+          "text": "Co-Infections"
+        },
+        {
+          "type": "paragraph",
+          "text": "Multiple pathogens may be detected in a single sample:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Report all detected pathogens",
+            "Common co-infections: RSV + Rhinovirus, Influenza + Coronavirus",
+            "Co-detection does not necessarily mean both are causing current illness",
+            "Some viruses (Rhinovirus, Adenovirus) may be shed for weeks after acute infection"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Reporting Requirements"
+        },
+        {
+          "type": "paragraph",
+          "text": "Final reports must include:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Patient demographics and specimen information",
+            "Date and time of collection and testing",
+            "Result for each pathogen: Detected, Not Detected, or Invalid",
+            "Ct values (optional, check lab policy)",
+            "Limitations statement per package insert",
+            "Authorizing technologist name and credentials",
+            "Medical director electronic signature"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "text": "Certain pathogens (Influenza, COVID-19, Pertussis) are reportable to public health authorities. Ensure proper reporting procedures are followed."
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting-respiratory",
+      "title": "Common Issues and Troubleshooting",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Issue: High Ct Values (Ct 35-40)"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Possible Causes:**"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Low viral load in sample (early or late in infection course)",
+            "Poor collection technique (insufficient cellular material)",
+            "Sample degradation (improper storage or handling)",
+            "Reagent degradation (improper storage or expired)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Actions:**"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Review collection procedure with submitter",
+            "Check sample transport and storage conditions",
+            "Verify reagent storage and expiration dates",
+            "Consider reporting as 'Presumptive Positive' with recommendation to retest"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Issue: Internal Control Failure"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Possible Causes:**"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Insufficient sample collected (dry swab)",
+            "PCR inhibitors present (blood, mucus)",
+            "Extraction failure",
+            "IC reagent not added or degraded"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Actions:**"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Check extraction log - was IC added?",
+            "Dilute sample extract 1:10 and retest",
+            "If still fails, request new specimen",
+            "Verify IC reagent not expired"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Issue: Negative Control Positive"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Possible Causes:**"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Contamination during plate setup",
+            "Contamination of master mix or water",
+            "Amplicon contamination in laboratory",
+            "Aerosol from positive samples"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Actions:**"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Do not report any results from this run",
+            "Decontaminate work area with 10% bleach",
+            "Open fresh reagent aliquots",
+            "Repeat entire run with new reagents",
+            "Review plate setup procedure with staff",
+            "Consider physical separation of pre- and post-PCR areas"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "danger",
+          "text": "Contamination is the most serious error in molecular testing. Never compromise on contamination investigation and remediation."
+        },
+        {
+          "type": "heading",
+          "text": "Issue: All Samples Positive"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Possible Causes:**"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Contamination event (see above)",
+            "Sample mix-up during extraction",
+            "Wrong PCR protocol selected"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Actions:**"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Do not report results",
+            "Review extraction and setup procedures",
+            "Verify correct protocol selected",
+            "Repeat with appropriate precautions"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Issue: Atypical Amplification Curves"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Observations:**"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Late amplification (cycle 35-40)",
+            "Irregular curve shape (not exponential)",
+            "Plateau phase not reached",
+            "Negative slope"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Actions:**"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Repeat sample in duplicate",
+            "If non-reproducible, report as negative",
+            "If reproducible, may be valid low-positive - correlate with clinical presentation",
+            "Document in QC log and review with supervisor"
+          ]
+        }
+      ]
+    }
+  ]
+}
+

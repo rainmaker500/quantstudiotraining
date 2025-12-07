@@ -1,0 +1,317 @@
+{
+  "id": "introduction",
+  "title": "Introduction to Studio 7 Flex",
+  "description": "Learn about the ThermoFisher Studio 7 Flex real-time PCR system, its capabilities, safety protocols, and regulatory compliance requirements.",
+  "duration": "45 minutes",
+  "sections": [
+    {
+      "id": "overview",
+      "title": "System Overview",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Welcome to Studio 7 Flex Training"
+        },
+        {
+          "type": "paragraph",
+          "text": "The ThermoFisher Studio 7 Flex Real-Time PCR System is a state-of-the-art molecular diagnostic platform designed for high-throughput testing in clinical laboratories. This system provides rapid, accurate detection of nucleic acids for infectious disease testing, including respiratory pathogens, urinary tract infections, and sexually transmitted infections."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Studio 7 Flex system combines automated sample processing with real-time PCR detection, delivering results in as little as 60-90 minutes from sample to answer. Its flexible design allows for simultaneous processing of multiple test types, making it ideal for busy clinical laboratories."
+        },
+        {
+          "type": "image-placeholder",
+          "alt": "Studio 7 Flex system overview showing the main unit",
+          "caption": "ThermoFisher Studio 7 Flex Real-Time PCR System"
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "text": "The Studio 7 Flex is FDA-cleared and CE-marked for in vitro diagnostic use in clinical laboratories."
+        }
+      ]
+    },
+    {
+      "id": "key-features",
+      "title": "Key Features and Capabilities",
+      "content": [
+        {
+          "type": "heading",
+          "text": "System Capabilities"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Throughput**: Process up to 96 samples per run",
+            "**Run Time**: 60-90 minutes typical turnaround time",
+            "**Detection Channels**: 5 fluorescence detection channels (FAM, HEX/VIC, ROX, Cy5, Cy5.5)",
+            "**Temperature Range**: 4°C to 99°C with ±0.5°C accuracy",
+            "**Sample Volume**: Minimum 50 µL, maximum 200 µL per well",
+            "**Sensitivity**: Limit of detection as low as 10 copies/mL depending on assay",
+            "**Specificity**: >99.5% for validated assays"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Integrated Features"
+        },
+        {
+          "type": "paragraph",
+          "text": "The system includes several integrated features that enhance workflow efficiency:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Automated thermal cycling** with rapid ramp rates",
+            "**Real-time optical detection** with LED excitation sources",
+            "**Integrated data analysis** software with automatic result calling",
+            "**Bar code scanning** for sample and reagent tracking",
+            "**Network connectivity** for LIS/LIMS integration",
+            "**Remote monitoring** capabilities via web interface",
+            "**Automated QC tracking** and documentation"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "text": "The Studio 7 Flex can run multiple different assay types simultaneously, allowing for efficient batch processing of diverse sample types."
+        }
+      ]
+    },
+    {
+      "id": "safety",
+      "title": "Safety Protocols and Precautions",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Laboratory Safety Requirements"
+        },
+        {
+          "type": "paragraph",
+          "text": "Working with the Studio 7 Flex system requires adherence to biosafety level 2 (BSL-2) practices. All specimens should be considered potentially infectious and handled accordingly."
+        },
+        {
+          "type": "heading",
+          "text": "Personal Protective Equipment (PPE)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Lab coat**: Disposable or reusable, fluid-resistant",
+            "**Gloves**: Nitrile or latex, changed between samples",
+            "**Face protection**: Safety glasses or face shield",
+            "**Closed-toe shoes**: Required in laboratory areas"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "warning",
+          "text": "Never operate the instrument with wet hands or in the presence of water. Electrical shock hazard exists."
+        },
+        {
+          "type": "heading",
+          "text": "Chemical Safety"
+        },
+        {
+          "type": "paragraph",
+          "text": "Reagents used with the Studio 7 Flex system may contain hazardous chemicals:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Guanidinium salts**: Irritant, use in ventilated area",
+            "**Ethanol**: Flammable, keep away from heat sources",
+            "**Sodium azide**: May be present in some buffers, toxic if ingested",
+            "Always consult Safety Data Sheets (SDS) before handling new reagents"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Biological Safety"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Handle all patient specimens as potentially infectious",
+            "Use appropriate containment (biosafety cabinet) when required",
+            "Dispose of biohazardous waste according to local regulations",
+            "Clean up spills immediately using appropriate disinfectants",
+            "Report all exposures to your laboratory supervisor immediately"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "danger",
+          "text": "Emergency Contact: In case of chemical exposure, immediately flush affected area with water for 15 minutes and seek medical attention. Have SDS available for treating physician."
+        }
+      ]
+    },
+    {
+      "id": "regulatory",
+      "title": "Regulatory Compliance",
+      "content": [
+        {
+          "type": "heading",
+          "text": "CLIA Requirements"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Studio 7 Flex system is used to perform high-complexity testing under the Clinical Laboratory Improvement Amendments (CLIA). Laboratories must:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Hold a valid CLIA certificate for high-complexity testing",
+            "Employ qualified personnel (director, technical supervisor, clinical consultant)",
+            "Maintain comprehensive quality control and quality assurance programs",
+            "Participate in proficiency testing programs",
+            "Document all testing activities and maintain records for minimum 2 years",
+            "Undergo regular inspections by CMS or accrediting agencies"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "CAP Accreditation"
+        },
+        {
+          "type": "paragraph",
+          "text": "Many laboratories choose College of American Pathologists (CAP) accreditation. Key requirements include:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Comprehensive quality management system",
+            "Validated test methods with documented performance characteristics",
+            "Regular equipment maintenance and calibration",
+            "Personnel competency assessment programs",
+            "Ongoing quality improvement initiatives"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "FDA Regulations"
+        },
+        {
+          "type": "paragraph",
+          "text": "Studio 7 Flex assays are FDA-cleared In Vitro Diagnostic (IVD) devices. Laboratories must:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Use assays only for their intended use as specified in package insert",
+            "Follow manufacturer's instructions without modification",
+            "Report any adverse events or product problems to FDA MedWatch",
+            "Maintain proper storage conditions for reagents",
+            "Track lot numbers and expiration dates"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "text": "Laboratory-developed tests (LDTs) or off-label use requires separate validation and may have different regulatory requirements."
+        }
+      ]
+    },
+    {
+      "id": "qc-fundamentals",
+      "title": "Quality Control Fundamentals",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Quality Control Basics"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quality control (QC) is essential for ensuring accurate and reliable test results. The Studio 7 Flex system requires both internal and external quality control measures."
+        },
+        {
+          "type": "heading",
+          "text": "Internal Controls"
+        },
+        {
+          "type": "paragraph",
+          "text": "Each Studio 7 Flex assay includes an internal control (IC) that:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Monitors the entire testing process from extraction through PCR",
+            "Detects inhibition or failures in sample processing",
+            "Must amplify for results to be valid",
+            "Typically targets a housekeeping gene or synthetic RNA"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "External Controls"
+        },
+        {
+          "type": "paragraph",
+          "text": "Run with each batch or daily, whichever is more frequent:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Positive Control**: Contains target nucleic acid, must be detected",
+            "**Negative Control**: Contains no target, must be negative",
+            "**Quality Control Material**: Third-party QC at defined concentrations"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "warning",
+          "text": "If any quality control fails, patient results cannot be reported until the issue is investigated and resolved."
+        },
+        {
+          "type": "heading",
+          "text": "QC Documentation"
+        },
+        {
+          "type": "paragraph",
+          "text": "All QC results must be documented and reviewed before releasing patient results. Required documentation includes:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Date and time of QC testing",
+            "Lot numbers of all reagents and controls",
+            "Expected vs. actual results",
+            "Operator initials and reviewer signature",
+            "Any corrective actions taken"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "learning-objectives",
+      "title": "Learning Objectives",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Module Completion Goals"
+        },
+        {
+          "type": "paragraph",
+          "text": "By the end of this training module, you will be able to:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Describe the key features and capabilities of the Studio 7 Flex system",
+            "Identify appropriate safety precautions for operating the instrument",
+            "Explain regulatory requirements for PCR testing (CLIA, CAP, FDA)",
+            "Understand the importance of quality control in molecular testing",
+            "Recognize when results are valid vs. requiring corrective action"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "success",
+          "text": "Ready to test your knowledge? Complete the module quiz to earn your completion badge and unlock the next module!"
+        }
+      ]
+    }
+  ]
+}
+
